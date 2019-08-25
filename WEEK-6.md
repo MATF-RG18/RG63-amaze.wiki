@@ -1,0 +1,5 @@
+It is done. This last commit was huge... Last minute typing is best minute typing. So things I added were: the antagonists - King Kaang, Whirly and Abraxos. I created a fighting system and attacks for everyone. I added some textures, wrote many comments(that was the hardest) and probably some other stuff I'm too tired now to mention.
+
+Things I wanted to add - a final boss - victory/defeat animation - some more attacks - shield for our deer(to be able to use it not just wear it as an accessory) - textures on the walls - i think that's it.
+
+Final thoughts - I should have started this project earlier.![WATER](https://github.com/MATF-RG18/RG63-amaze/blob/master/screenshots/Screenshot%20from%202019-08-25%2023-35-26.png)![EARTH](https://github.com/MATF-RG18/RG63-amaze/blob/master/screenshots/Screenshot%20from%202019-08-25%2023-36-37.png)![FIRE](https://github.com/MATF-RG18/RG63-amaze/blob/master/screenshots/Screenshot%20from%202019-08-25%2023-37-22.png)![AIR](https://github.com/MATF-RG18/RG63-amaze/blob/master/screenshots/Screenshot%20from%202019-08-25%2023-38-43.png)
